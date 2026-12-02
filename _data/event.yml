@@ -28,7 +28,7 @@ registration_opens: "December 1, 2026"    # shown while registration_open is fal
 early_bird_deadline: "February 28, 2027"                   # e.g. "February 20, 2027". Leave "" if none.
 # Links to your Google Forms (paste the form's share link)
 participant_form_url: "https://forms.gle/HmDuJmQWFSgsbqVbA"
-vendor_form_url: "https://forms.gle/h7vkhJ2N1mjLkBoaA"
+vendor_form_url: "https://forms.gle/HK9aWxPjRyMbM39N6"
 
 # --- Payment instructions ---
 payment_hours: 24                         # hours to pay after registering
