@@ -27,7 +27,7 @@ registration_open: true                  # true = Register buttons appear, false
 registration_opens: "December 1, 2026"    # shown while registration_open is false
 early_bird_deadline: "February 28, 2027"                   # e.g. "February 20, 2027". Leave "" if none.
 # Links to your Google Forms (paste the form's share link)
-participant_form_url: "https://forms.gle/HmDuJmQWFSgsbqVbA"
+participant_form_url: "https://docs.google.com/forms/d/e/1FAIpQLScDXwBXF0mLRv9HxfwD2l8wVmSSQcTsp3k0-XAR4ekY3cirGg/viewform?usp=pp_url&entry.1698408675=0&entry.516021962=0&entry.1491956941=0&entry.498485918=2&entry.150585481=0&entry.16142925=0&entry.573137867=0&entry.2128467740=0&entry.1563380546=0&entry.389424394=0"
 vendor_form_url: "https://forms.gle/HK9aWxPjRyMbM39N6"
 
 # --- Payment instructions ---
